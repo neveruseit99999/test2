@@ -6,8 +6,6 @@
 void main()
 {
     int num;
-    int digit;
-    int sum;
 
     clrscr();
 
