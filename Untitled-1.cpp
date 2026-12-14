@@ -18,7 +18,7 @@ void main()
 
     sum = num1 + num2; 
 
-    printf("/nsum = %d" , sum);
+    printf("\nsum = %d" , sum);
 
     getch();
 }
